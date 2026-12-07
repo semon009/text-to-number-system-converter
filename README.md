@@ -37,7 +37,3 @@ From the root folder containing `Number_Converter`:
 javac Number_Converter/*.java
 java Number_Converter.Main
 ```
-```bash
-javac Number_Converter/*.java
-java Number_Converter.Main
-```
